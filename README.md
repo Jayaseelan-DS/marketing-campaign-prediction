@@ -41,6 +41,8 @@ marketing_campaign/
    streamlit run app.py
    ```
 
+**Full documentation:** see [DOCUMENTATION.md](DOCUMENTATION.md) for the cleaning steps, EDA, model comparison and limitations.
+
 ## Method summary
 
 **Cleaning**
