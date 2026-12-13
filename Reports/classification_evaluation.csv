@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1
+Logistic Regression (no Revenue),0.8872,0.9613,0.8874,0.9229
+Decision Tree (no Revenue),0.8778,0.9624,0.8735,0.9158
+Random Forest tuned (no Revenue),0.8937,0.9544,0.9034,0.9282
+Random Forest (with Revenue),0.9802,0.9967,0.9771,0.9868
